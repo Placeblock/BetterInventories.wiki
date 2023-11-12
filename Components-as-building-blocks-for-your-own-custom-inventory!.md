@@ -1,5 +1,6 @@
 Before you can work with the API there is a fundamental concept you should understand first.
 
+## Conecept
 All Inventories are built out of components. In the API these are called sections.
 If you are a web-developer you can compare these sections to html-elements!
 They create rules how things should be aligned and structure the inventory.
@@ -14,7 +15,6 @@ This lets you create some sort of tree structure of sections which represent you
 The API contains many predefined sections, from simple clickable Buttons to more complex Paginators.
 
 ## Example
-
 ![Inventory Example](https://codelix.de/images/containerexample.jpg)
 
 This example shows a simple chest inventory. The green sections are just Item Sections (Could be buttons).
