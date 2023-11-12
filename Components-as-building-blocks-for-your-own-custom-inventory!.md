@@ -13,6 +13,8 @@ Another cool thing about GUIPanes is that they can contain other sections.
 This lets you create some sort of tree structure of sections which represent your inventory.
 The API contains many predefined sections, from simple clickable Buttons to more complex Paginators.
 
+## Example
+
 ![Inventory Example](https://codelix.de/images/containerexample.jpg)
 
 This example shows a simple chest inventory. The green sections are just Item Sections (Could be buttons).
